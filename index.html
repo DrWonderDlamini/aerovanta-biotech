@@ -1,1 +1,702 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AeroVanta BioTech is an early-stage research-driven biotechnology initiative exploring antimicrobial air filtration and intelligent environmental monitoring.">
+<title>AeroVanta BioTech | Science for Safer Air</title>
+
+<style>
+:root {
+  --navy: #081c2c;
+  --teal: #16a6a1;
+  --light: #eaf8f7;
+  --white: #ffffff;
+  --text: #30485b;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f8fa;
+  color: var(--text);
+  line-height: 1.7;
+}
+header {
+  background: var(--navy);
+  color: white;
+  padding: 20px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: white;
+}
+.logo span {
+  color: #47ded4;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+  margin: 8px 12px;
+  font-size: 14px;
+}
+nav a:hover {
+  color: #47ded4;
+}
+.hero {
+  background: linear-gradient(125deg, #081c2c, #124d58);
+  color: white;
+  padding: 110px 8%;
+}
+.hero-content {
+  max-width: 950px;
+  margin: auto;
+}
+.eyebrow {
+  color: #63ded6;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+h1 {
+  font-size: clamp(36px, 6vw, 68px);
+  line-height: 1.1;
+  margin: 25px 0;
+  letter-spacing: -2px;
+}
+.hero p {
+  max-width: 740px;
+  font-size: 20px;
+  color: #d1e4e8;
+}
+.button {
+  display: inline-block;
+  background: #54d8ce;
+  color: #081c2c;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 13px 25px;
+  border-radius: 7px;
+  margin: 12px 8px 0 0;
+}
+.button:hover {
+  background: #a3ece6;
+}
+section {
+  padding: 70px 7%;
+}
+.container {
+  max-width: 1150px;
+  margin: auto;
+}
+h2 {
+  color: var(--navy);
+  font-size: 35px;
+  line-height: 1.2;
+  margin-top: 0;
+}
+h3 {
+  color: var(--navy);
+  line-height: 1.4;
+}
+.section-label {
+  color: #087e79;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: bold;
+  font-size: 13px;
+}
+.white {
+  background: white;
+}
+.light {
+  background: var(--light);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-top: 35px;
+}
+.card {
+  background: white;
+  border: 1px solid #dce7eb;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 5px 20px rgba(8,28,44,.04);
+}
+.card-number {
+  font-size: 35px;
+  font-weight: bold;
+  color: #087e79;
+}
+.stats {
+  background: var(--navy);
+  color: white;
+  padding: 45px 7%;
+}
+.stats-grid {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 30px;
+}
+.stat {
+  text-align: center;
+}
+.stat strong {
+  display: block;
+  font-size: 37px;
+  color: #63ded6;
+}
+.stat p {
+  font-size: 14px;
+  color: #d2e4e8;
+}
+.paper {
+  background: white;
+  border-left: 4px solid var(--teal);
+  padding: 25px;
+  margin: 20px 0;
+}
+a {
+  color: #087e79;
+}
+.paper a {
+  font-weight: bold;
+}
+.notice {
+  padding: 20px;
+  background: #eef4f7;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.founder {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 35px;
+  align-items: start;
+}
+.founder-profile {
+  background: var(--navy);
+  color: white;
+  padding: 35px;
+  border-radius: 12px;
+}
+.founder-profile h3 {
+  color: white;
+}
+.initials {
+  font-size: 42px;
+  font-weight: bold;
+  color: #63ded6;
+}
+.contact {
+  text-align: center;
+  background: #0d3847;
+  color: white;
+}
+.contact h2 {
+  color: white;
+}
+.contact p {
+  max-width: 720px;
+  margin: 20px auto;
+}
+footer {
+  background: var(--navy);
+  color: #b9cbd4;
+  text-align: center;
+  padding: 30px 7%;
+  font-size: 13px;
+}
+@media(max-width:700px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  nav a {
+    margin: 8px 12px 8px 0;
+  }
+  .hero {
+    padding: 65px 7%;
+  }
+  section {
+    padding: 45px 6%;
+  }
+  .founder {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">AeroVanta <span>BioTech</span></div>
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#technology">Technology</a>
+    <a href="#research">Research</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#founder">Founder</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">
+      ENVIRONMENTAL BIOTECHNOLOGY · RESEARCH INITIATIVE
+    </div>
+
+    <h1>Beyond filtration.<br>Toward safer air.</h1>
+
+    <p>
+      AeroVanta BioTech is an early-stage initiative exploring
+      advanced antimicrobial filtration, functional nanomaterials
+      and intelligent environmental monitoring to address
+      airborne pathogens and indoor air quality challenges.
+    </p>
+
+    <a class="button" href="#technology">
+      Explore Our Technology
+    </a>
+
+    <a class="button" href="#research">
+      Scientific Foundation
+    </a>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="stats-grid">
+
+    <div class="stat">
+      <strong>97%</strong>
+      <p>Viral aerosol removal reported under specific experimental conditions</p>
+    </div>
+
+    <div class="stat">
+      <strong>8</strong>
+      <p>Peer-reviewed journal publications by the founder</p>
+    </div>
+
+    <div class="stat">
+      <strong>NT$4.5M</strong>
+      <p>Academic research project participation</p>
+    </div>
+
+    <div class="stat">
+      <strong>6+ years</strong>
+      <p>Business operations experience</p>
+    </div>
+
+  </div>
+</div>
+
+<section id="about" class="white">
+  <div class="container">
+
+    <div class="section-label">Our mission</div>
+    <h2>Translating scientific discovery into practical impact</h2>
+
+    <p>
+      Indoor air quality and airborne microbial contamination
+      remain important environmental and public health challenges.
+      Conventional filtration can remove airborne particles,
+      while additional technologies may help address microbial
+      viability and environmental monitoring.
+    </p>
+
+    <p>
+      AeroVanta BioTech explores the integration of functional
+      antimicrobial materials with filtration and environmental
+      sensing. Our initial research and development focus is on
+      potential applications in healthcare and other high-risk
+      indoor environments.
+    </p>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Our Vision</h3>
+        <p>
+          A future where scientifically validated environmental
+          biotechnology contributes to healthier indoor spaces.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Our Approach</h3>
+        <p>
+          Combining materials science, aerosol technology,
+          microbiology and environmental monitoring.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Our Ambition</h3>
+        <p>
+          To translate academic research into safe, scalable
+          and commercially viable environmental technologies.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="technology" class="light">
+  <div class="container">
+
+    <div class="section-label">Technology</div>
+    <h2>Three complementary technology areas</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <div class="card-number">01</div>
+        <h3>Antimicrobial Filtration</h3>
+        <p>
+          Exploring functional filter materials incorporating
+          silver, titanium dioxide, copper and chitosan-based
+          systems for airborne microbial control.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-number">02</div>
+        <h3>Environmental Intelligence</h3>
+        <p>
+          Exploring connected sensing and cloud-based
+          monitoring to support the assessment of indoor
+          environmental conditions and filtration performance.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-number">03</div>
+        <h3>Evidence-Based Validation</h3>
+        <p>
+          Prioritizing microbial infectivity assessment,
+          durability, pressure drop, nanoparticle release,
+          operational safety and independent performance testing.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="research" class="white">
+  <div class="container">
+
+    <div class="section-label">Scientific foundation</div>
+    <h2>Built on peer-reviewed research</h2>
+
+    <p>
+      The proposed initiative draws on the founder's published
+      research in environmental biotechnology, antimicrobial
+      nanomaterials and indoor air quality.
+    </p>
+
+    <article class="paper">
+      <h3>
+        Enhanced removal of viral aerosols using
+        nanosilver/TiO2-chitosan filters combined
+        with a negative air ionizer
+      </h3>
+
+      <p>
+        Journal of Environmental Chemical Engineering,
+        Volume 12, Article 112973 (2024).
+      </p>
+
+      <p>
+        Research investigating functionalized filtration
+        materials and enhanced viral aerosol removal.
+      </p>
+
+      <a href="https://doi.org/10.1016/j.jece.2024.112973"
+         target="_blank" rel="noopener">
+        Read the published research
+      </a>
+    </article>
+
+    <article class="paper">
+      <h3>
+        Improving hospital air quality with a
+        nano-Ag/chitosan-TiO2 filter system
+        and cloud-based monitoring
+      </h3>
+
+      <p>
+        Indoor Air, Article 8243815 (2025).
+      </p>
+
+      <p>
+        Research integrating nanomaterial-based filtration
+        with environmental monitoring in healthcare settings.
+      </p>
+
+      <a href="https://doi.org/10.1155/ina/8243815"
+         target="_blank" rel="noopener">
+        Read the published research
+      </a>
+    </article>
+
+    <div class="notice">
+      Published findings relate to academic experimental
+      systems and specific study conditions. They do not
+      establish the performance, clinical efficacy, safety
+      or regulatory approval of a future commercial product.
+      Commercial development is subject to intellectual
+      property clearance and independent validation.
+    </div>
+
+  </div>
+</section>
+
+<section class="light">
+  <div class="container">
+
+    <div class="section-label">Potential applications</div>
+    <h2>Environmental biotechnology for healthier spaces</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Healthcare Facilities</h3>
+        <p>
+          Hospitals, clinics and laboratories are potential
+          environments for future technology evaluation.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Commercial Buildings</h3>
+        <p>
+          Exploring future compatibility with existing
+          ventilation and air purification infrastructure.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Educational Environments</h3>
+        <p>
+          Investigating future applications in schools,
+          universities and shared indoor environments.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Industrial Environments</h3>
+        <p>
+          Potential long-term applications in controlled
+          environments and occupational health protection.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="roadmap" class="white">
+  <div class="container">
+
+    <div class="section-label">Development roadmap</div>
+    <h2>From scientific evidence to product validation</h2>
+
+    <p>
+      The following roadmap represents proposed development
+      objectives, subject to funding, technical feasibility,
+      intellectual property assessment and partner engagement.
+    </p>
+
+    <div class="grid">
+
+      <div class="card">
+        <div class="card-number">01</div>
+        <h3>Discovery</h3>
+        <p>
+          Customer discovery, intellectual property review,
+          technical feasibility and team formation.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-number">02</div>
+        <h3>Prototype</h3>
+        <p>
+          Develop an engineered filter concept and assess
+          manufacturing and integration requirements.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-number">03</div>
+        <h3>Validation</h3>
+        <p>
+          Conduct independent efficacy and safety testing,
+          durability assessment and pilot feasibility studies.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-number">04</div>
+        <h3>Commercial Readiness</h3>
+        <p>
+          Evaluate regulatory pathways, manufacturing
+          partnerships and potential commercial deployment.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="founder" class="light">
+  <div class="container">
+
+    <div class="section-label">Founder</div>
+    <h2>Scientific expertise. Entrepreneurial ambition.</h2>
+
+    <div class="founder">
+
+      <div class="founder-profile">
+        <div class="initials">WND</div>
+        <h3>Dr. Wonder Nathi Dlamini</h3>
+        <p>Founder of the initiative</p>
+        <p>
+          Environmental Biotechnology<br>
+          Nanomaterials<br>
+          Aerosol Science<br>
+          Microbial Ecology
+        </p>
+      </div>
+
+      <div>
+
+        <h3>About the Founder</h3>
+
+        <p>
+          Dr. Wonder Nathi Dlamini is an environmental
+          biotechnology scientist from Eswatini, based in Taiwan,
+          with interdisciplinary expertise in antimicrobial
+          nanomaterials, aerosol science, microbial ecology
+          and environmental monitoring.
+        </p>
+
+        <p>
+          He holds a PhD in Environmental Science and Technology
+          from National Yang Ming Chiao Tung University, Taiwan,
+          and MSc and BSc degrees from National Chung Hsing University.
+        </p>
+
+        <p>
+          His experience includes academic and industry-linked
+          research, laboratory and pilot-scale experimentation,
+          international scientific communication, engineering
+          business operations and student mentorship.
+        </p>
+
+        <h3>Selected achievements</h3>
+
+        <ul>
+          <li>National science-fair first-place awards in Eswatini, 2004–2009.</li>
+          <li>PhD completed in 2025 with a GPA of 4.03/4.30.</li>
+          <li>Eight peer-reviewed journal publications.</li>
+          <li>Participation in an NT$4.5 million academic research project.</li>
+          <li>Outstanding Research Achievement Award, NYCU, 2024.</li>
+          <li>First Prize, Taiwan Occupational Hygiene Association research competition, 2025.</li>
+          <li>More than six years of engineering-business operations experience.</li>
+          <li>Associate Fellow of the Higher Education Academy, United Kingdom.</li>
+        </ul>
+
+        <a href="https://orcid.org/0000-0002-6239-1241"
+           target="_blank" rel="noopener">
+          ORCID
+        </a>
+        &nbsp; | &nbsp;
+
+        <a href="https://www.linkedin.com/in/dlaminiwonder"
+           target="_blank" rel="noopener">
+          LinkedIn
+        </a>
+        &nbsp; | &nbsp;
+
+        <a href="https://scholar.google.com/citations?user=wB2zq4wAAAAJ"
+           target="_blank" rel="noopener">
+          Google Scholar
+        </a>
+        &nbsp; | &nbsp;
+
+        <a href="https://sites.google.com/view/wonderdlamini"
+           target="_blank" rel="noopener">
+          Academic Website
+        </a>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container">
+
+    <h2>Connecting science and innovation</h2>
+
+    <p>
+      We welcome scientific exchange with researchers,
+      environmental biotechnology specialists, engineers
+      and others interested in evidence-based environmental
+      technology development.
+    </p>
+
+    <a class="button"
+       href="https://www.linkedin.com/in/dlaminiwonder"
+       target="_blank" rel="noopener">
+      Connect with the Founder
+    </a>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>AeroVanta BioTech · 2026</p>
+
+  <p>
+    An early-stage independent research and entrepreneurial
+    initiative based in Taiwan.
+  </p>
+
+  <p>
+    AeroVanta BioTech is a working project name.
+    This informational website does not represent an incorporated
+    company, an approved medical device or a commercially
+    validated product. No institutional endorsement is implied.
+  </p>
+</footer>
+
+</body>
+</html>
+
